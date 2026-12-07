@@ -24,24 +24,26 @@ def show_menu(): #displays main menu options#
     print("4. Exit")
 
 def main():
-    show_menu()
+    while True:
+        show_menu()
 
-    choice = input("Type number to choose an option: ")#prompts user to input choice#
+        choice = input("Type number to choose an option: ")#prompts user to input choice#
 
-    if choice == "1":
-        create_palette()
+        if choice == "1":
+            create_palette()
 
-    elif choice == "2":
-        generate_palette()
+        elif choice == "2":
+            generate_palette()
 
-    elif choice == "3":
-        view_palettes()
+        elif choice == "3":
+            view_palettes()
 
-    elif choice == "4":
-        print("Thank you for using my program!")
+        elif choice == "4":
+            print("Thank you for using my program!")
+            break
 
-    else:
-        print("Invalid choice, please enter one of the number options above.")
+        else:
+            print("Invalid choice, please enter one of the number options above.")
 
 def create_palette(): #create palette function, allows user to create color palette#
     print("\nCreate your own color palette!")
